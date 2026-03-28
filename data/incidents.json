@@ -1,0 +1,4 @@
+[
+  {"log": "CPU usage spiked to 95%", "resolution": "Scaled ECS service"},
+  {"log": "Memory usage exceeded threshold", "resolution": "Restarted container"}
+]
